@@ -1,0 +1,26 @@
+.login-container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  background: white;
+}
+
+.login-container h2 { margin-bottom: 12px; }
+.login-container input {
+  width: 100%;
+  padding: 10px 12px;
+  margin: 8px 0;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.error-message { color: #b00020; margin-top:8px; }
+.success-message { color: #006400; margin-top:8px; }

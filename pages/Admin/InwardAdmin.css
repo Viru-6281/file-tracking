@@ -1,0 +1,95 @@
+.inward-container {
+  background: #f9fafc;
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  min-height: calc(100vh - 120px);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.inward-card {
+  background: white;
+  width: 600px;
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ddd;
+}
+
+.inward-card h2 {
+  text-align: center;
+  color: #003366;
+  margin-bottom: 25px;
+  font-size: 22px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  margin-bottom: 15px;
+  gap: 10px;
+}
+
+.form-row label {
+  font-weight: 600;
+  color: #333;
+}
+
+.form-row input,
+.form-row select,
+.form-row textarea {
+  width: 100%;
+  padding: 8px 10px;
+  border: 1px solid #aaa;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.form-row input:focus,
+.form-row select:focus,
+.form-row textarea:focus {
+  outline: none;
+  border-color: #00509e;
+  box-shadow: 0 0 5px rgba(0, 80, 158, 0.3);
+}
+
+.inward-no {
+  color: #d60000;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.date-label {
+  margin-left: 60px;
+}
+
+.inward-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.inward-buttons button {
+  background: #00509e;
+  color: #f5f5f5;
+  padding: 8px 25px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.inward-buttons button:hover {
+  background: #003366;
+}
+
+.clear-btn {
+  background: #999;
+}
+
+.clear-btn:hover {
+  background: #666;
+}

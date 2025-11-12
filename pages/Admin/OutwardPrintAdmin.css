@@ -1,0 +1,109 @@
+/* Reset */
+body, html {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden; /* disables scrolling for whole page */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.print-container {
+  position: fixed;
+  top: 120px; /* starts below header */
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 70px); /* remaining height */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f4f4;
+}
+
+
+/* Card */
+.print-card {
+  background-color: #fff;
+  border: 1px solid #ccc;
+  width: 90%;
+  max-width: 950px;
+  padding: 25px 35px;
+  border-radius: 6px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+.branch-title {
+  color: red;
+  font-size: 18px;
+  margin: 3px 0;
+}
+
+.sub-branch {
+  color: #006400;
+  font-size: 17px;
+  margin-bottom: 20px;
+}
+
+/* Form layout */
+.print-form {
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.form-row label {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-row input {
+  width: 120px;
+  padding: 6px 8px;
+  border: 1px solid #999;
+  border-radius: 3px;
+  font-size: 14px;
+}
+
+.submit-btn,
+.print-btn {
+  background-color: #e0e0e0;
+  color: #000;
+  border: 1px solid #999;
+  padding: 6px 18px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.submit-btn:hover,
+.print-btn:hover {
+  background-color: #d6d6d6;
+}
+
+/* Result box */
+.result-box {
+  height: 200px;
+  background-color: #e0e0e0;
+  border: 1px solid #999;
+  margin-top: 15px;
+  overflow: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Print button container */
+.print-btn-container {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
